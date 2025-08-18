@@ -1,6 +1,6 @@
 • Linguaggio: Python.
 
-• Libreria esterna: pandas, scikit-learn, numpy, scipy
+• Librerie esterne: pandas, scikit-learn, numpy, scipy
 
 ---
 
